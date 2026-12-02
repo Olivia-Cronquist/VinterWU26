@@ -1,5 +1,6 @@
-body {
+* {
     margin: 0;
+    padding: 0;
     font-family: "Courier Prime", monospace;
 }
 
@@ -105,7 +106,7 @@ main {
     border-radius: 30px;
     margin-top: 2rem;
     display: grid;
-    grid-template: 5% repeat(3, 1fr) / repeat(3, 1fr);
+    grid-template: 2% repeat(3, 1fr) / repeat(3, 1fr);
     gap: 1rem;
     padding: 1rem;
     color: white;
@@ -165,12 +166,20 @@ article {
 
 .card {
     display: flex;
+    flex-direction: column;
     justify-content: center;
-    padding-top: 1rem;
+    align-items: center;
+}
+
+.card p {
+    font-size: medium;
+    padding: 1rem;
 }
 
 .card-img {
     height: 200px;
+    width: 200px;
+    padding: 1rem;
 }
 
 footer {
